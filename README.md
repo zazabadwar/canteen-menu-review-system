@@ -51,7 +51,7 @@ Before running the project, make sure you have:
 
 ## Video Demo
 You can watch the demo here:  
-https://youtube.com/
+https://youtube.com/@queeniezaza?si=_7nryAx_VQyHfgnE
 
 
 ## License
